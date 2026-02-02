@@ -1,2 +1,1 @@
-﻿Console.WriteLine("Hello from feature-1!");
-
+﻿Console.WriteLine("Bugfix applied.");
